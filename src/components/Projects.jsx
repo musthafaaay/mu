@@ -8,11 +8,11 @@ function ProjectCard({ project, onOpen }) {
   return (
     <button className={`project-card ${project.className}`} type="button" onClick={() => onOpen(project)} aria-label={`Open project ${project.title}`}>
       <div className="project-image-wrap" data-image-reveal>
-        <img src={project.image} alt={`${project.title} visual placeholder`} loading="lazy" />
+        <img src={project.image} alt={`${project.title} thumbnail`} loading="lazy" />
         <div className="project-image-shade" />
         <span className="project-image-index">PROJECT / {project.id}</span>
         <span className="project-open"><ArrowUpRight size={19} /></span>
-        <span className="project-image-caption">REPLACE WITH PROJECT MEDIA</span>
+        <span className="project-image-caption">{project.video ? 'VIDEO PROJECT · OPEN TO VIEW' : 'REPLACE WITH PROJECT MEDIA'}</span>
       </div>
       <div className="project-card-info">
         <div><span className="project-category">{project.category} <i>·</i> {project.year}</span><h3 data-reveal="words">{project.title}</h3><p data-fade>{project.description}</p></div>
@@ -41,7 +41,7 @@ function ProjectModal({ project, onClose }) {
     <AnimatePresence>
       {project && (
         <motion.div className="project-modal-backdrop" role="presentation" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
-          <motion.div className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" initial={reduceMotion ? false : { y: 36, opacity: 0, scale: 0.98 }} animate={{ y: 0, opacity: 1, scale: 1 }} exit={reduceMotion ? { opacity: 0 } : { y: 24, opacity: 0, scale: 0.985 }} transition={{ duration: reduceMotion ? 0 : 0.45, ease: [0.22, 1, 0.36, 1] }}>
+          <motion.div className={`project-modal${project.video ? ' project-modal-video' : ''}`} role="dialog" aria-modal="true" aria-labelledby="modal-title" initial={reduceMotion ? false : { y: 36, opacity: 0, scale: 0.98 }} animate={{ y: 0, opacity: 1, scale: 1 }} exit={reduceMotion ? { opacity: 0 } : { y: 24, opacity: 0, scale: 0.985 }} transition={{ duration: reduceMotion ? 0 : 0.45, ease: [0.22, 1, 0.36, 1] }}>
             <div className="modal-topline"><span><span className="eyebrow-line" /> PROJECT / {project.id}</span><button type="button" aria-label="Close project preview" onClick={onClose}><X size={19} /></button></div>
             <div className="modal-image">{project.video ? <video src={project.video} poster={project.image} controls playsInline /> : <img src={project.image} alt="" />}<span>{project.video ? 'PROJECT FILM' : 'MEDIA PLACEHOLDER — ADD YOUR IMAGE OR VIDEO'}</span></div>
             <div className="modal-copy"><div><span className="project-category">{project.category} <i>·</i> {project.year}</span><h2 id="modal-title">{project.title}</h2></div><div><p>{project.description}</p><span className="modal-deliverables">{project.deliverables}</span></div></div>

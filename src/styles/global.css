@@ -229,11 +229,14 @@ button:focus-visible, a:focus-visible { outline: 2px solid #65ab9d; outline-offs
 /* Project detail modal */
 .project-modal-backdrop { position: fixed; z-index: 110; inset: 0; display: grid; place-items: center; padding: 25px; overflow-y: auto; background: rgba(3,6,5,.84); backdrop-filter: blur(12px); }
 .project-modal { width: min(850px, 100%); max-height: calc(100vh - 50px); padding: clamp(19px, 3.6vw, 35px); overflow: auto; background: #111714; color: #f3f5f1; box-shadow: 0 30px 120px rgba(0,0,0,.45); }
+.project-modal-video { width: min(660px, 100%); }
 .modal-topline { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; color: #9ca9a1; font: 8px var(--mono); letter-spacing: .1em; }
 .modal-topline > span { display: flex; align-items: center; gap: 11px; }
 .modal-topline button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; background: transparent; cursor: pointer; transition: border-color .25s ease, background .25s ease; }
 .modal-topline button:hover { border-color: var(--teal-bright); background: rgba(26,118,109,.15); }
 .modal-image { position: relative; height: clamp(190px, 39vw, 370px); overflow: hidden; background: #17221d; }
+.project-modal-video .modal-image { height: auto; aspect-ratio: 16 / 9; }
+.project-modal-video .modal-image video { object-fit: contain; background: #080b09; }
 .modal-image img, .modal-image video { width: 100%; height: 100%; object-fit: cover; }
 .modal-image span { position: absolute; right: 15px; bottom: 14px; color: white; font: 7px var(--mono); letter-spacing: .1em; text-shadow: 0 1px 5px #000; }
 .modal-copy { display: grid; grid-template-columns: 1fr .8fr; gap: 30px; padding-top: 25px; }
