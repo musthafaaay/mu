@@ -5,6 +5,7 @@ export const projects = [
     category: 'Video Production',
     year: '2025',
     image: '/images/project-wild.svg',
+    video: '/images/Timeless.mp4',
     description: 'A visual study of place, pace, and the details we almost miss. Production, edit, and final colour.',
     deliverables: 'Direction · Production · Edit · Colour',
     className: 'project-featured',
