@@ -13,10 +13,10 @@ export default function Contact() {
       <div className="page-shell">
         <div className="section-topline"><span className="eyebrow"><span className="eyebrow-line" /> 04 — The next chapter</span><span className="section-coordinate">GOOD THINGS START WITH A HELLO</span></div>
         <div className="contact-content">
-          <span className="section-kicker" data-fade>HAVE A GOOD ONE IN MIND?</span>
+          <span className="section-kicker" data-fade>CONTACT FOR CREATIVE PROJECTS</span>
           <h2 className="contact-heading" data-reveal="words">Let’s create<br /><span>something</span><br />great<span className="contact-period">.</span></h2>
           <div className="contact-lower">
-            <p data-reveal="lines">Have an idea or a creative project? Let’s turn it into something unforgettable.</p>
+            <p data-reveal="lines">For freelance video editing, video production, graphic design, or visual storytelling enquiries, get in touch. I’m based in Kondotty, Malappuram, and welcome projects from across Kerala.</p>
             <a className="whatsapp-button" href={whatsappUrl} target="_blank" rel="noreferrer" data-fade>
               <span className="whatsapp-symbol"><MessageCircle size={20} strokeWidth={1.5} /></span><span className="whatsapp-button-copy"><small>START A CONVERSATION</small><strong>Message me on WhatsApp</strong></span><ArrowUpRight className="whatsapp-arrow" size={20} />
             </a>

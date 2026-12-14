@@ -31,8 +31,6 @@ export default function Navbar() {
 
   useEffect(() => {
     document.body.classList.toggle('menu-open', menuOpen);
-    if (menuOpen) window.__portfolioLenis?.stop();
-    else window.__portfolioLenis?.start();
     return () => document.body.classList.remove('menu-open');
   }, [menuOpen]);
 

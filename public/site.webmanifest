@@ -1,0 +1,17 @@
+{
+  "name": "Muhammed Musthafa K P | Creative Portfolio",
+  "short_name": "Muhammed Musthafa",
+  "description": "Video editor and graphic designer in Kerala, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

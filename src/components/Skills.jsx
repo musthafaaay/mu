@@ -1,13 +1,14 @@
 import { useRef } from 'react';
-import { Aperture, ArrowUpRight, Clapperboard, Layers3, PenTool, Scissors } from 'lucide-react';
+import { Aperture, ArrowUpRight, Clapperboard, Layers3, PenTool, Scissors, SlidersHorizontal } from 'lucide-react';
 import useSectionReveal from '../hooks/useSectionReveal.js';
 
 const skills = [
-  { name: 'Adobe Premiere Pro', short: 'Pr', type: 'Video editing', description: 'Finding the rhythm in a story, one considered cut at a time.', icon: Scissors, className: 'adobe-premiere' },
-  { name: 'DaVinci Resolve', short: 'DR', type: 'Colour & finishing', description: 'Giving every frame its own light, texture, and atmosphere.', icon: Aperture, className: 'davinci' },
-  { name: 'Adobe After Effects', short: 'Ae', type: 'Motion graphics', description: 'Bringing visual systems to life through movement and time.', icon: Layers3, className: 'adobe-after' },
-  { name: 'Adobe Photoshop', short: 'Ps', type: 'Image making', description: 'Composing details into a clear and memorable visual language.', icon: Clapperboard, className: 'adobe-photoshop' },
-  { name: 'Adobe Illustrator', short: 'Ai', type: 'Graphic design', description: 'Building identities and forms with clarity and intention.', icon: PenTool, className: 'adobe-illustrator' },
+  { name: 'Adobe Premiere Pro', short: 'Pr', type: 'Video editing', description: 'Shaping story and pace through considered cuts.', icon: Scissors, className: 'adobe-premiere' },
+  { name: 'DaVinci Resolve', short: 'DR', type: 'Colour grading', description: 'Finishing images with balanced colour and atmosphere.', icon: Aperture, className: 'davinci' },
+  { name: 'Adobe After Effects', short: 'Ae', type: 'Motion graphics', description: 'Bringing type, shape, and visual ideas into motion.', icon: Layers3, className: 'adobe-after' },
+  { name: 'Adobe Photoshop', short: 'Ps', type: 'Image making', description: 'Composing imagery into a clear visual language.', icon: Clapperboard, className: 'adobe-photoshop' },
+  { name: 'Adobe Illustrator', short: 'Ai', type: 'Graphic design', description: 'Building vector artwork and identity systems.', icon: PenTool, className: 'adobe-illustrator' },
+  { name: 'Adobe Lightroom', short: 'Lr', type: 'Photo finishing', description: 'Refining light, tone, and colour in still images.', icon: SlidersHorizontal, className: 'adobe-lightroom' },
 ];
 
 export default function Skills() {
@@ -16,10 +17,10 @@ export default function Skills() {
   return (
     <section className="skills section-dark" id="skills" ref={ref}>
       <div className="page-shell">
-        <div className="section-topline"><span className="eyebrow"><span className="eyebrow-line" /> 02 — The toolkit</span><span className="section-coordinate">TOOLS, CHOSEN WITH CARE</span></div>
+        <div className="section-topline"><span className="eyebrow"><span className="eyebrow-line" /> 02 — Professional skills</span><span className="section-coordinate">EDITING, COLOUR, MOTION & DESIGN</span></div>
         <div className="skills-intro">
-          <div><span className="section-kicker" data-fade>CRAFT / SOFTWARE / CURIOSITY</span><h2 className="display-heading skills-heading" data-reveal="chars">Tools of<br /><span>my craft.</span></h2></div>
-          <p data-reveal="lines">A small, considered toolkit for shaping raw material into work that feels intentional. The software is only the starting point.</p>
+          <div><span className="section-kicker" data-fade>VIDEO / PRODUCTION / GRAPHIC DESIGN</span><h2 className="display-heading skills-heading" data-reveal="chars">Professional<br /><span>skills.</span></h2></div>
+          <p data-reveal="lines">A practical toolkit for video editing, colour grading, motion graphics, image making, and graphic design. The software supports the story; the choices shape it.</p>
         </div>
         <div className="skills-grid">
           {skills.map((skill, index) => {
@@ -36,7 +37,7 @@ export default function Skills() {
             );
           })}
         </div>
-        <div className="skills-footnote"><span>01—05 / SOFTWARE IS A TOOL. TASTE IS THE PRACTICE.</span><span>02 / 05</span></div>
+        <div className="skills-footnote"><span>01—06 / SOFTWARE IS A TOOL. TASTE IS THE PRACTICE.</span><span>02 / 05</span></div>
       </div>
     </section>
   );
