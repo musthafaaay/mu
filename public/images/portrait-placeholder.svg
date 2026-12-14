@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 980" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="760" y2="980" gradientUnits="userSpaceOnUse"><stop stop-color="#1B3934"/><stop offset=".48" stop-color="#12231F"/><stop offset="1" stop-color="#090D0C"/></linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 475 -390 0 411 342)" gradientUnits="userSpaceOnUse"><stop stop-color="#6FA89A" stop-opacity=".44"/><stop offset="1" stop-color="#12544F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="figure" x1="411" y1="235" x2="396" y2="981" gradientUnits="userSpaceOnUse"><stop stop-color="#263C36"/><stop offset=".45" stop-color="#17241F"/><stop offset="1" stop-color="#0A1110"/></linearGradient>
+    <linearGradient id="face" x1="379" y1="183" x2="453" y2="488" gradientUnits="userSpaceOnUse"><stop stop-color="#B39A7B"/><stop offset="1" stop-color="#4D473D"/></linearGradient>
+    <filter id="blur" x="-150" y="-150" width="1060" height="1280" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="70"/></filter>
+    <pattern id="grain" width="125" height="125" patternUnits="userSpaceOnUse"><circle cx="4" cy="12" r="1" fill="#fff" fill-opacity=".1"/><circle cx="71" cy="83" r="1" fill="#fff" fill-opacity=".12"/><circle cx="109" cy="35" r="1" fill="#fff" fill-opacity=".08"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h760v980H0z"/><path fill="url(#halo)" d="M0 0h760v980H0z"/>
+  <ellipse cx="390" cy="932" fill="#3B7062" fill-opacity=".35" filter="url(#blur)" rx="228" ry="60"/>
+  <path d="M172 980c13-178 59-317 170-369 29-14 59-22 91-22s62 8 91 22c111 52 157 191 170 369H172Z" fill="url(#figure)"/>
+  <path d="M336 570c21-28 37-60 42-98h69c6 38 20 70 43 98-25 35-56 53-77 53-21 0-52-18-77-53Z" fill="#695D4D"/>
+  <path d="M301 346c0-119 35-185 140-185s140 66 140 185c0 107-55 178-140 178s-140-71-140-178Z" fill="url(#face)"/>
+  <path d="M300 341c-10-126 41-207 151-207 82 0 135 53 136 170-22-5-47-18-63-40-61 43-134 49-223 38l-1 39Z" fill="#161A16"/>
+  <path d="M303 352c-12-10-26-6-30 12-5 22 8 57 27 65m279-77c12-10 26-6 30 12 5 22-8 57-27 65" fill="#806F59"/>
+  <path d="M328 365c17-8 34-8 51-2m79 0c17-6 34-6 51 2" stroke="#28231D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M345 383c11-5 24-5 35 0m91 0c11-5 24-5 35 0" stroke="#171714" stroke-width="6" stroke-linecap="round"/>
+  <path d="m416 382-9 70 16 7" stroke="#806D58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M382 484c19 10 43 10 62 0" stroke="#302920" stroke-width="6" stroke-linecap="round"/>
+  <path d="M292 615c32 54 70 78 124 78s92-24 124-78l54 62-60 303H298l-60-303 54-62Z" fill="#253932"/>
+  <path d="m383 617 33 67 33-67" stroke="#829A87" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M0 0h760v980H0z" fill="url(#grain)"/>
+  <path d="M46 46h668v888H46z" stroke="#D6E5DD" stroke-opacity=".16"/>
+  <text x="380" y="866" fill="#D7E4DC" fill-opacity=".8" font-family="Arial,sans-serif" font-size="14" letter-spacing="4" text-anchor="middle">REPLACE WITH YOUR PORTRAIT</text>
+</svg>

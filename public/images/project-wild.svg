@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 850" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="720" y1="0" x2="720" y2="850" gradientUnits="userSpaceOnUse"><stop stop-color="#C69764"/><stop offset=".44" stop-color="#66796B"/><stop offset="1" stop-color="#17332B"/></linearGradient>
+    <linearGradient id="fg" x1="720" y1="380" x2="720" y2="850" gradientUnits="userSpaceOnUse"><stop stop-color="#385B48"/><stop offset="1" stop-color="#07120F"/></linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 260 -310 0 977 337)" gradientUnits="userSpaceOnUse"><stop stop-color="#F3C48A" stop-opacity=".78"/><stop offset="1" stop-color="#E3A875" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v850H0z"/><path fill="url(#sun)" d="M0 0h1440v850H0z"/>
+  <circle cx="960" cy="319" r="79" fill="#F7CEA0" fill-opacity=".78" filter="url(#soft)"/><circle cx="960" cy="319" r="52" fill="#FFE0B7" fill-opacity=".76"/>
+  <path d="m0 489 178-96 121 52 179-115 162 124 130-96 178 106 127-79 203 118 162-96v443H0V489Z" fill="#2D5144" fill-opacity=".82"/>
+  <path d="m0 576 162-111 141 70 176-132 185 161 164-99 126 83 148-100 160 91 178-125v441H0V576Z" fill="#18382F"/>
+  <path d="M0 682c218-111 372-87 553-15 191 76 351 47 505-24 144-65 263-38 382 16v191H0V682Z" fill="url(#fg)"/>
+  <path d="M355 850c17-117 30-229 46-305m-46 190c-63-70-85-139-91-201m96 269c75-103 109-173 122-251m-710 298c31-107 54-211 61-291m-10 190c-58-49-91-114-103-169m131 270c54-67 75-126 87-193" stroke="#789274" stroke-opacity=".75" stroke-width="9" stroke-linecap="round"/>
+  <path d="M0 0h1440v850H0z" fill="#08100D" fill-opacity=".16"/>
+  <text x="80" y="92" fill="#F2E4D2" fill-opacity=".86" font-family="Arial,sans-serif" font-size="16" letter-spacing="7">FIELD NOTES / NO. 01</text>
+</svg>

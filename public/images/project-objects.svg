@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#563834"/><stop offset=".55" stop-color="#2F2728"/><stop offset="1" stop-color="#101314"/></linearGradient><linearGradient id="shape" x1="252" y1="138" x2="625" y2="573" gradientUnits="userSpaceOnUse"><stop stop-color="#D9B78D"/><stop offset="1" stop-color="#8B6757"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h900v700H0z"/><circle cx="450" cy="357" r="248" stroke="#D5B998" stroke-opacity=".22"/><circle cx="450" cy="357" r="192" stroke="#D5B998" stroke-opacity=".28"/>
+  <path d="M450 111 663 234v246L450 603 237 480V234l213-123Z" fill="url(#shape)" fill-opacity=".9"/>
+  <path d="m450 111 0 246m213-123L450 357 237 234m426 246L450 357 237 480m213-123v246" stroke="#251D1C" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="450" cy="357" r="85" fill="#252426"/><path d="M423 386c27-36 27-69 0-105 36 27 69 27 105 0-27 36-27 69 0 105-36-27-69-27-105 0Z" fill="#D5B995"/>
+  <text x="40" y="55" fill="#F2E3D3" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">FORM / MOTION STUDY</text>
+</svg>

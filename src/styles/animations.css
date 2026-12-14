@@ -1,0 +1,13 @@
+@keyframes marquee-scroll { to { transform: translateX(-50%); } }
+@keyframes scroll-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+
+[data-reveal="chars"] .char,
+[data-reveal="words"] .word-mask { display: inline-block; overflow: hidden; vertical-align: bottom; }
+[data-reveal="words"] .word { display: inline-block; }
+[data-reveal="lines"] .line { display: block; overflow: hidden; }
+[data-reveal="lines"] .line-inner { display: inline-block; }
+[data-reveal="chars"] .char { will-change: transform, opacity, filter; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal], [data-fade], [data-image-reveal] { clip-path: none !important; filter: none !important; opacity: 1 !important; transform: none !important; }
+}
