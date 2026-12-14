@@ -25,6 +25,7 @@ export const projects = [
     category: 'Motion Graphics',
     year: '2024',
     image: '/images/project-objects.svg',
+    video: '/images/animation.mp4',
     description: 'A kinetic identity exploring the relationship between shape, type, and movement.',
     deliverables: 'Art direction · Motion design',
     className: '',

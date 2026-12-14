@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 
-const portraitImage = '/images/portrait-placeholder.svg'; // Replace with your portrait file in public/images.
+const portraitImage = '/images/hero.png';
 
 export default function Hero() {
   const heroRef = useRef(null);
@@ -55,12 +55,12 @@ export default function Hero() {
           <div className="portrait-index">FRAME 001 <span>·</span> VISUAL STORYTELLER</div>
           <div className="portrait-frame">
             <div className="portrait-color-wash" />
-            <img className="portrait-art" src={portraitImage} alt="Replace this portrait placeholder with your photograph" />
+            <img className="portrait-art" src={portraitImage} alt="Portrait of Muhammed Musthafa K P" />
             <div className="portrait-corner portrait-corner-tl" />
             <div className="portrait-corner portrait-corner-br" />
             <div className="portrait-side-label">INDEPENDENT / 2026</div>
           </div>
-          <div className="hero-image-note"><span className="note-dot" /> Your portrait goes here <span className="note-rule" /></div>
+          <div className="hero-image-note"><span className="note-dot" /> Visual storyteller <span className="note-rule" /></div>
           <div className="hero-visual-caption"><span>VISUALS WITH INTENTION</span><span>09° 58' N&nbsp; 76° 16' E</span></div>
         </div>
       </div>
