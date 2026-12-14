@@ -23,8 +23,8 @@ export default function Contact() {
           </div>
           <div className="contact-details">
             <a href="tel:+919072953030" className="contact-detail"><span className="contact-detail-label">WHATSAPP / PHONE</span><span>+91 90729 53030 <ArrowUpRight size={15} /></span></a>
-            <a href="mailto:hello@example.com" className="contact-detail"><span className="contact-detail-label">EMAIL / REPLACE THIS</span><span>hello@example.com <Mail size={15} /></span></a>
-            <a href="https://instagram.com/" target="_blank" rel="noreferrer" className="contact-detail"><span className="contact-detail-label">INSTAGRAM / ADD YOUR PROFILE</span><span>@yourhandle <Instagram size={15} /></span></a>
+            <a href="mailto:mhdmusthafakp4@gmail.com" className="contact-detail"><span className="contact-detail-label">EMAIL</span><span>mhdmusthafakp4@gmail.com <Mail size={15} /></span></a>
+            <a href="https://instagram.com/musthafaaay" target="_blank" rel="noreferrer" className="contact-detail"><span className="contact-detail-label">INSTAGRAM</span><span>@musthafaaay <Instagram size={15} /></span></a>
           </div>
         </div>
         <div className="contact-endnote"><span>IF IT FEELS RIGHT, LET’S MAKE IT REAL.</span><ArrowDownRight size={17} /></div>
